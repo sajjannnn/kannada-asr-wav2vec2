@@ -1,0 +1,49 @@
+cat >> .gitignore <<'EOF'
+
+# Original dataset
+/IISc_RESPIN_train_kn_small/
+*.tar.gz
+*.wav
+*.flac
+
+# Generated datasets
+/data.csv
+/data/raw/
+/data/processed/
+/data/splits/
+/prepared_dataset/
+*.arrow
+*.parquet
+
+# Model weights and checkpoints
+/checkpoints/
+/outputs/
+checkpoint-*/
+*.safetensors
+*.pt
+*.pth
+pytorch_model.bin
+optimizer.pt
+
+# Python environments and cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE and logs
+.vscode/
+.idea/
+*.log
+
+# Experiment tracking
+wandb/
+runs/
+EOF
