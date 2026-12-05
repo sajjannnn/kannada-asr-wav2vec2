@@ -47,3 +47,5 @@ venv/
 wandb/
 runs/
 EOF
+/final_model/
+/decoding/lm_data/
